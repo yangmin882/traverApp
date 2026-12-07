@@ -1,2 +1,2 @@
 # traverApp
-基于springai的旅游推荐APP，前端iOS APP，后端SpringBoot，毕业设计
+基于springai的旅游推荐APP，前端iOS APP，后端SpringBoot，毕业设计。其中使用了deepseek官方的API平台提供大模型，百度地图的API服务用于获取经纬度
